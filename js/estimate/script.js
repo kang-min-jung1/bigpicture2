@@ -12,7 +12,7 @@ document.querySelectorAll('.cat-btn').forEach(function(btn) {
 });
 
 // ── 카카오톡 채널 상담 링크 (공용) ─────────────────────────────
-const KAKAO_CHANNEL_URL = 'http://pf.kakao.com/_xnxgfGX/chat';
+const KAKAO_CHANNEL_URL = 'https://pf.kakao.com/_xnxgfGX/chat';
 
 // ── 이미지 슬롯 HTML 생성 ────────────────────────────────────
 function imgSlot(src, alt) {

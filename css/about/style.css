@@ -755,3 +755,14 @@ body {
     font-size: 13px;
   }
 }
+/* 푸터 카카오톡 상담 링크 */
+.footer-info a {
+  color: #666666;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color 0.2s;
+}
+
+.footer-info a:hover {
+  color: #111111;
+}
